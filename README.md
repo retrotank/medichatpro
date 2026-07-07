@@ -1,0 +1,1 @@
+The medical chatbot project involves uploading patient records (PDFs) into a vector database, creating a chat interface for doctors to ask questions, retrieving relevant information using the vector database, and using an LLM to provide diagnoses and suggestions.
